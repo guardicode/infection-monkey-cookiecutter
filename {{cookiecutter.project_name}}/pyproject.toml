@@ -61,6 +61,9 @@ extend-select = [
     "BLE",  # Blind except checks
     "RUF",  # Astral's native rules
 ]
+ignore = [
+    "UP040",  # PEP 695 aliases change runtime objects (pydantic schemas, isinstance)
+]
 
 [tool.ruff.lint.mccabe]
 max-complexity = 10
